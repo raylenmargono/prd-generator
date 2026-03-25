@@ -1,0 +1,53 @@
+{
+  "skill_name": "prd-generator",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "I want to build a todo app with a React frontend and Node backend with user authentication",
+      "expected_output": "A PRD markdown file with detailed requirements and a tasks.md with verifiable, ordered tasks each having integration/e2e tests",
+      "files": [],
+      "assertions": [
+        {"id": "prd-sections", "text": "PRD contains all required sections: Overview, Goals, Tech Stack, Architecture, Data Model, Feature Requirements, Out of Scope"},
+        {"id": "task-format", "text": "Tasks use ralph-compatible checkbox format: - [ ] N. description"},
+        {"id": "every-task-has-test", "text": "Every task has a Test: line with a runnable command"},
+        {"id": "dependency-order", "text": "Tasks are dependency-ordered: scaffolding/infra before features"},
+        {"id": "functional-tests", "text": "Tests verify behavior (HTTP calls, test runners, assertions) not just file existence"},
+        {"id": "tech-rationale", "text": "Tech stack includes rationale for each choice"},
+        {"id": "error-handling", "text": "Features describe error handling and edge cases"},
+        {"id": "specific-data-model", "text": "Data model specifies actual field names, types, and relationships"}
+      ]
+    },
+    {
+      "id": 1,
+      "prompt": "I need a CLI tool that watches a directory for new CSV files and loads them into a Postgres database",
+      "expected_output": "A PRD markdown file covering CLI tool requirements, file watching, CSV parsing, DB loading, and a tasks.md with verifiable tasks",
+      "files": [],
+      "assertions": [
+        {"id": "prd-sections", "text": "PRD contains all required sections: Overview, Goals, Tech Stack, Architecture, Data Model, Feature Requirements, Out of Scope"},
+        {"id": "task-format", "text": "Tasks use ralph-compatible checkbox format: - [ ] N. description"},
+        {"id": "every-task-has-test", "text": "Every task has a Test: line with a runnable command"},
+        {"id": "dependency-order", "text": "Tasks are dependency-ordered: scaffolding/infra before features"},
+        {"id": "functional-tests", "text": "Tests verify behavior (HTTP calls, test runners, assertions) not just file existence"},
+        {"id": "tech-rationale", "text": "Tech stack includes rationale for each choice"},
+        {"id": "error-handling", "text": "Features describe error handling and edge cases"},
+        {"id": "specific-data-model", "text": "Data model specifies actual field names, types, and relationships"}
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Build me a URL shortener API with analytics tracking",
+      "expected_output": "A PRD markdown file for the API service with analytics requirements and a tasks.md with verifiable tasks",
+      "files": [],
+      "assertions": [
+        {"id": "prd-sections", "text": "PRD contains all required sections: Overview, Goals, Tech Stack, Architecture, Data Model, Feature Requirements, Out of Scope"},
+        {"id": "task-format", "text": "Tasks use ralph-compatible checkbox format: - [ ] N. description"},
+        {"id": "every-task-has-test", "text": "Every task has a Test: line with a runnable command"},
+        {"id": "dependency-order", "text": "Tasks are dependency-ordered: scaffolding/infra before features"},
+        {"id": "functional-tests", "text": "Tests verify behavior (HTTP calls, test runners, assertions) not just file existence"},
+        {"id": "tech-rationale", "text": "Tech stack includes rationale for each choice"},
+        {"id": "error-handling", "text": "Features describe error handling and edge cases"},
+        {"id": "specific-data-model", "text": "Data model specifies actual field names, types, and relationships"}
+      ]
+    }
+  ]
+}
